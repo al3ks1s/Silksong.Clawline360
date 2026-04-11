@@ -269,12 +269,12 @@ namespace Clawline360.Patches
                     gameObject = gofsm,
                     activate = false,
                     recursive = false,
-                }, 0); // ProxyCollider
+                }, 0);  // ProxyCollider
                 __instance.InsertAction("Grab Anim", new SetCollider
                 {
                     gameObject = new FsmOwnerDefault(),
                     active = true
-                }, 0); // ProxyCollider
+                }, 0);          // ProxyCollider
                 __instance.InsertAction("Grab Anim", new SetHeroControllerCollider
                 {
                     gameObject = new FsmOwnerDefault()
