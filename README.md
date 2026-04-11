@@ -1,3 +1,3 @@
-# 360Harpoon
+# Harpoon360
 
-A Hollow Knight: Silksong mod.
+Allows to use the clawline in any direction!

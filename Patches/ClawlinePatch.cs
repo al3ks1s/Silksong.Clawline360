@@ -1,15 +1,13 @@
-﻿
-using HarmonyLib;
-using Harpoon360.Actions;
+﻿using HarmonyLib;
+using Clawline360.Actions;
 using HutongGames.PlayMaker;
 using HutongGames.PlayMaker.Actions;
 using Silksong.FsmUtil;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
-namespace Harpoon360.Patches
+namespace Clawline360.Patches
 {
-    internal class HarpoonPatch
+    internal class ClawlinePatch
     {
 
         [HarmonyPrefix]
@@ -19,7 +17,7 @@ namespace Harpoon360.Patches
             if (__instance.FsmName == "Harpoon Dash")
             {
 
-                Harpoon360Plugin.Log.LogInfo("Listening to harpoon dash");
+                Clawnline360Plugin.Log.LogInfo("Editing harpoon dash");
 
                 var go = new GameObject("Harpoon360");
                 go.transform.parent = HeroController.instance.gameObject.transform;
@@ -60,7 +58,7 @@ namespace Harpoon360.Patches
 
                 // Left Side -----------------------------------
                 __instance.DisableAction("Ring Check L", 15);
-                __instance.AddAction("Ring Check L", new Harpoon360Raycheck
+                __instance.AddAction("Ring Check L", new Clawline360Raycheck
                 {
                     Hero = new FsmOwnerDefault(),
                     Direction = inputVector,
@@ -132,7 +130,7 @@ namespace Harpoon360.Patches
 
                 // Right Side -----------------------------------
                 __instance.DisableAction("Ring Check R", 15);
-                __instance.AddAction("Ring Check R", new Harpoon360Raycheck
+                __instance.AddAction("Ring Check R", new Clawline360Raycheck
                 {
                     Hero = new FsmOwnerDefault(),
                     Direction = inputVector,
@@ -298,17 +296,5 @@ namespace Harpoon360.Patches
 
             }
         }
-
-        //[HarmonyPrefix]
-        //[HarmonyPatch(typeof(FsmState), "OnEnter")]
-        //private static void PatchStateListen(FsmState __instance)
-        //{
-
-        //    if (__instance.Fsm.Name == "Harpoon Dash")
-        //    {
-        //        Harpoon360Plugin.Log.LogInfo($"[STATE LISTENER] {__instance.name}");
-        //    }
-        //}
-
     }
 }

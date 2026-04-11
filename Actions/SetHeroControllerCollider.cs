@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Text;
 using UnityEngine;
 
-namespace Harpoon360.Actions
+namespace Clawline360.Actions
 {
     internal class SetHeroControllerCollider: FsmStateAction
     {

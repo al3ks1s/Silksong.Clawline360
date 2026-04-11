@@ -2,7 +2,7 @@
 using InControl;
 using UnityEngine;
 
-namespace Harpoon360.Actions
+namespace Clawline360.Actions
 {
     internal class GetHeroDirectionInput: FsmStateAction
     {

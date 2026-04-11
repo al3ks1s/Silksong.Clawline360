@@ -3,9 +3,9 @@ using UnityEngine;
 using System;
 using HutongGames.PlayMaker;
 
-namespace Harpoon360.Actions
+namespace Clawline360.Actions
 {
-    internal class Harpoon360Raycheck : HarpoonDashRayCheck
+    internal class Clawline360Raycheck : HarpoonDashRayCheck
     {
 
         public new FsmVector2 Direction;
